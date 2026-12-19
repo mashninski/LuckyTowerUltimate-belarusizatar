@@ -2,6 +2,8 @@
 
 Поўны аматарскі пераклад гульні **[Lucky Tower Ultimate](https://store.steampowered.com/app/1700270/)** на беларускую мову (клясычны правапіс, тарашкевіца). Перакладзена ўсё: дыялёгі, мэню, налады, падказкі, канцоўкі і тытры (≈9900 радкоў). Жарты, рыфмы і загадкі не перакладаліся даслоўна, а адаптаваліся.
 
+**Аўтар перакладу:** mashninski · Telegram: [t.me/mashninski](https://t.me/mashninski)
+
 **Вэрсія перакладу:** 1.0 · **Гульня:** Steam build 25727595 · **[⬇️ Спампаваць](https://github.com/mashninski/LuckyTowerUltimate-belarusizatar/releases/latest/download/LuckyTowerUltimate_Belarusian_v1.0.zip)** (1,2 МБ)
 
 <br>
